@@ -92,28 +92,11 @@ To prevent runtime failures caused by long email bodies (such as newsletters or 
 
 ---
 
-## ▶️ How to Run the Project
-
-1. Clone the repository:
-   ```bash
-   git clone https://github.com/<your-username>/gmail-to-sheets-automation.git
-   cd gmail-to-sheets-automation
-Install dependencies:
-
-bash
-Copy code
-pip install -r requirements.txt
-Add your OAuth credentials:
-
-Place credentials.json inside the credentials/ folder
-
-Update config.py with your Google Sheet ID
-
 Run the application:
 
-bash
-Copy code
+bash 
 python src/main.py
 
 👩‍💻 Author
 Sahana K Katenahalli
+
